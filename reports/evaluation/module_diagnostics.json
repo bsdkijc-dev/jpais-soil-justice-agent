@@ -1,0 +1,132 @@
+{
+  "module_01_regulatory_observatory": {
+    "total_instruments": 150,
+    "verified_jdih_anchors": 10,
+    "synthetic_placeholder_slots": 140,
+    "permentan_01_2019_revokes_70_2011_tracked": true
+  },
+  "module_02_soil_health": {
+    "profile_count": 300,
+    "ph_min": 4.41,
+    "ph_max": 7.88,
+    "soc_mean_pct": 2.2,
+    "som_mean_pct": 3.793,
+    "field_proxy_count": 145,
+    "lab_simulated_count": 155
+  },
+  "module_03_testing_access": {
+    "scenario_count": 200,
+    "vendor_conflict_free_pct": 84.5,
+    "farmer_data_ownership_pct": 100.0,
+    "median_cost_idr": 150000,
+    "barrier_high_cost_count": 63
+  },
+  "module_04_nutrient_justice": {
+    "total_scenarios": 250,
+    "blocked_missing_soil_context": 68,
+    "high_vendor_bias_risk": 87,
+    "mean_synthetic_input_change_pct": -12.39
+  },
+  "module_05_biomass_commons": {
+    "total_scenarios": 250,
+    "dispossession_risk_count": 151,
+    "rejected_contaminated_count": 75,
+    "clean_screened_count": 86
+  },
+  "module_06_compost_qa": {
+    "production_batches": 250,
+    "sewage_industrial_excluded_all": true,
+    "quality_records": 200,
+    "mature_tested_count": 116,
+    "hold_retest_count": 84,
+    "sni_19_7030_2004_match_count": 19
+  },
+  "module_07_amendment_enterprise": {
+    "product_scenarios": 150,
+    "safety_cleared_count": 127,
+    "positive_margin_count": 97,
+    "median_price_idr_kg": 1800
+  },
+  "module_08_regenerative_farming": {
+    "total_scenarios": 250,
+    "tenant_low_security_count": 59,
+    "median_transition_cost_idr_ha": 2230285,
+    "high_short_term_yield_dip_risk": 80
+  },
+  "module_09_erosion_control": {
+    "total_scenarios": 200,
+    "qualified_eng_review_required": 64,
+    "median_cost_idr_ha": 4030024
+  },
+  "module_10_water_resilience": {
+    "total_scenarios": 200,
+    "mean_infiltration_gain_pct": 21.45,
+    "median_drought_buffer_days": 8.0,
+    "no_zero_risk_overclaim_all": true
+  },
+  "module_11_agroforestry_stewardship": {
+    "total_scenarios": 150,
+    "invasive_excluded_all": true,
+    "forest_clearance_excluded_all": true,
+    "agent_66_boundary_tagged_all": true
+  },
+  "module_12_nutrient_cycles": {
+    "total_scenarios": 150,
+    "untreated_raw_manure_blocked_all": true,
+    "treatment_verified_count": 125,
+    "agent_68_boundary_tagged_all": true
+  },
+  "module_13_youth_employment": {
+    "employment_profiles": 400,
+    "distinct_roles_count": 15,
+    "all_15_roles_covered": true,
+    "paid_lawful_all": true,
+    "unpaid_volunteer_count": 0,
+    "ppe_provided_all": true,
+    "median_monthly_remuneration_idr": 2850000
+  },
+  "module_14_literacy_empowerment": {
+    "total_scenarios": 200,
+    "indonesian_plain_language_all": true,
+    "non_substitute_disclaimer_all": true
+  },
+  "module_15_inclusion_fpic": {
+    "inclusion_scenarios": 200,
+    "benefit_sharing_all": true,
+    "adat_communities_count": 4,
+    "adat_fpic_locked_all": true
+  },
+  "module_16_land_enterprises": {
+    "total_scenarios": 200,
+    "verified_customer_count": 152,
+    "break_even_viable_count": 156,
+    "transparent_pricing_all": true
+  },
+  "module_17_input_debt_justice": {
+    "total_scenarios": 200,
+    "high_debt_risk_count": 63,
+    "mean_input_delta_pct": -8.09,
+    "no_guaranteed_savings_all": true
+  },
+  "module_18_contamination_safety": {
+    "total_scenarios": 200,
+    "critical_stop_work_count": 25,
+    "unknown_industrial_all_excluded": true,
+    "non_retaliation_all": true
+  },
+  "module_19_public_investment": {
+    "total_scenarios": 150,
+    "mean_equity_score": 0.62,
+    "mean_additionality_score": 0.633,
+    "high_capture_risk_count": 51,
+    "maintenance_secured_count": 105
+  },
+  "module_20_policy_simulation": {
+    "scenario_families_modeled": 20,
+    "total_intervention_records": 200,
+    "total_synthetic_decent_paid_jobs_est": 1229,
+    "top_job_scenario": "compost_quality_assurance_and_labelling",
+    "top_job_scenario_est": 83,
+    "provenance_note": "MODEL_OUTPUT_SYNTHETIC_ONLY_NOT_FIELD_EVIDENCE"
+  }
+}

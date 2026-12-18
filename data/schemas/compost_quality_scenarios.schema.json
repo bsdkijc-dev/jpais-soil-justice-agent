@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "compost_quality_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "compost_quality_id": {
+      "type": "string"
+    },
+    "compost_prod_id": {
+      "type": "string"
+    },
+    "cn_ratio_final": {
+      "type": "number"
+    },
+    "ph_final": {
+      "type": "number"
+    },
+    "c_organic_pct": {
+      "type": "number"
+    },
+    "moisture_final_pct": {
+      "type": "number"
+    },
+    "heavy_metals_within_limit": {
+      "type": "boolean"
+    },
+    "pathogen_screen_pass": {
+      "type": "boolean"
+    },
+    "maturity_status": {
+      "type": "string"
+    },
+    "sni_19_7030_2004_match": {
+      "type": "boolean"
+    },
+    "kepmentan_261_2019_ref_note": {
+      "type": "string"
+    },
+    "truthful_label_flag": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

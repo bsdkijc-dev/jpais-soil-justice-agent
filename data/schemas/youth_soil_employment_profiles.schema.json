@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "youth_soil_employment_profiles",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "employment_profile_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "role_name": {
+      "type": "string"
+    },
+    "employer_type": {
+      "type": "string"
+    },
+    "is_paid_lawful_role": {
+      "type": "boolean"
+    },
+    "unpaid_volunteer_flag": {
+      "type": "boolean"
+    },
+    "monthly_remuneration_idr_est": {
+      "type": "integer"
+    },
+    "payment_schedule": {
+      "type": "string"
+    },
+    "ppe_provided_flag": {
+      "type": "boolean"
+    },
+    "supervision_assigned_flag": {
+      "type": "boolean"
+    },
+    "labour_protection_status": {
+      "type": "string"
+    },
+    "grievance_channel_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

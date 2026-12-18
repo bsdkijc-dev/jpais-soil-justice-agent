@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "inclusion_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "inclusion_scenario_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "priority_group": {
+      "type": "string"
+    },
+    "barrier_type": {
+      "type": "string"
+    },
+    "fpic_status": {
+      "type": "string"
+    },
+    "benefit_sharing_flag": {
+      "type": "boolean"
+    },
+    "accessibility_accommodation_flag": {
+      "type": "boolean"
+    },
+    "grievance_channel_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

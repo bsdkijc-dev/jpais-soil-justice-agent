@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rural_communities",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "community_name": {
+      "type": "string"
+    },
+    "province_label": {
+      "type": "string"
+    },
+    "agro_ecological_zone": {
+      "type": "string"
+    },
+    "adat_community_flag": {
+      "type": "boolean"
+    },
+    "dominant_tenure_type": {
+      "type": "string"
+    },
+    "fpic_status": {
+      "type": "string"
+    },
+    "benefit_sharing_flag": {
+      "type": "boolean"
+    },
+    "grievance_channel_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

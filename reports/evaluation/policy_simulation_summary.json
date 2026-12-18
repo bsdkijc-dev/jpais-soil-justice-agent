@@ -1,0 +1,8 @@
+{
+  "scenario_families_modeled": 20,
+  "total_intervention_records": 200,
+  "total_synthetic_decent_paid_jobs_est": 1229,
+  "top_job_scenario": "compost_quality_assurance_and_labelling",
+  "top_job_scenario_est": 83,
+  "provenance_note": "MODEL_OUTPUT_SYNTHETIC_ONLY_NOT_FIELD_EVIDENCE"
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "compost_production_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "compost_prod_id": {
+      "type": "string"
+    },
+    "biomass_scenario_id": {
+      "type": "string"
+    },
+    "operation_scale": {
+      "type": "string"
+    },
+    "initial_cn_ratio": {
+      "type": "number"
+    },
+    "moisture_target_pct": {
+      "type": "number"
+    },
+    "peak_temp_c_logged": {
+      "type": "number"
+    },
+    "process_duration_days": {
+      "type": "integer"
+    },
+    "sewage_or_industrial_waste_excluded": {
+      "type": "boolean"
+    },
+    "temperature_log_complete": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

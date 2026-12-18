@@ -1,0 +1,19 @@
+{
+  "title": "CARYE-63 Soil Justice & Rural Youth Stewardship (Synthetic Pilot 2026)",
+  "id": "judicialcollege/carye-63-soil-justice-synthetic-pilot",
+  "licenses": [
+    {
+      "name": "apache-2.0"
+    }
+  ],
+  "isPrivate": true,
+  "keywords": [
+    "agriculture",
+    "soil-health",
+    "regenerative-farming",
+    "environmental-justice",
+    "synthetic-data",
+    "indonesia"
+  ],
+  "description": "Strictly synthetic non-field pilot (seed 20261218) for JPAIS Micro-Agent 63 (CARYE-SH-SJ-RFSLSMEA v1.0). 29 normalized tables (6,782 rows), SHA-256 manifest, DuckDB/SQLite databases, and 20-scenario policy simulation. First 10 rows of regulatory_instruments carry verified public JDIH metadata (retrieved 2026-12-18). Fieldwork, soil sampling, FPIC execution, and public flip remain LOCKED pending human approval."
+}

@@ -1,0 +1,7 @@
+gate_id,phase_or_action,status,approved_by,date,notes
+GATE-01,Phase 1 Read-Only Audit,APPROVED_COMPLETE,User,2026-12-18,Local audit & JDIH check complete
+GATE-02,"Phase 2 Schema, Governance & Synthetic Pilot",APPROVED_COMPLETE,User,2026-12-18,"Seed 20261218, synthetic only"
+GATE-03,Phase 3 Module Implementation & Simulations,APPROVED_COMPLETE,User,2026-12-18,20 subpackages & 20-scenario simulation executed
+GATE-04,Phase 4 Automated QA (220+ pytest) & 19 Reports,APPROVED_COMPLETE,User,2026-12-18,All pytest checks passing & 19 reports written
+GATE-05,Phase 5 Portal & Private Archival,APPROVED_COMPLETE,User,2026-12-18,Static docs/index.html & private dataset-metadata.json staged; local git committed
+GATE-06,Fieldwork / Soil Sampling / FPIC Execution / Outreach,LOCKED,,,Strictly prohibited without written human auth

@@ -1,0 +1,5 @@
+[project]
+name = "carye-sh-rfslsmea"
+version = "1.0.0"
+description = "JPAIS Micro-Agent 63 — Soil Justice & Rural Youth Stewardship (Synthetic Pilot)"
+requires-python = ">=3.11"

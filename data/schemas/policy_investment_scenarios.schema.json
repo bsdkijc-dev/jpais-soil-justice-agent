@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "policy_investment_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "policy_investment_id": {
+      "type": "string"
+    },
+    "programme_focus": {
+      "type": "string"
+    },
+    "budget_idr_band": {
+      "type": "string"
+    },
+    "distributional_equity_score_0_1": {
+      "type": "number"
+    },
+    "capture_fraud_risk_band": {
+      "type": "string"
+    },
+    "additionality_score_0_1": {
+      "type": "number"
+    },
+    "maintenance_funding_secured_flag": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

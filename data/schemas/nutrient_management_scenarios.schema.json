@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "nutrient_management_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "nutrient_scenario_id": {
+      "type": "string"
+    },
+    "soil_profile_id": {
+      "type": "string"
+    },
+    "crop_name": {
+      "type": "string"
+    },
+    "soil_test_verified_flag": {
+      "type": "boolean"
+    },
+    "primary_constraint": {
+      "type": "string"
+    },
+    "recommendation_status": {
+      "type": "string"
+    },
+    "vendor_bias_risk": {
+      "type": "string"
+    },
+    "synthetic_input_change_pct_est": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

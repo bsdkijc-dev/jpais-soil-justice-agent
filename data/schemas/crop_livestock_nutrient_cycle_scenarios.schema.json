@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "crop_livestock_nutrient_cycle_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "nutrient_cycle_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "input_stream": {
+      "type": "string"
+    },
+    "treatment_verified_flag": {
+      "type": "boolean"
+    },
+    "untreated_raw_manure_blocked": {
+      "type": "boolean"
+    },
+    "application_buffer_days": {
+      "type": "integer"
+    },
+    "food_safety_risk_band": {
+      "type": "string"
+    },
+    "owner_boundary_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

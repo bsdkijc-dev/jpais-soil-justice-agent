@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "policy_interventions",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "intervention_id": {
+      "type": "string"
+    },
+    "scenario_family": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "estimated_cost_idr_ha": {
+      "type": "integer"
+    },
+    "decent_paid_jobs_est": {
+      "type": "integer"
+    },
+    "equity_safeguard_flag": {
+      "type": "boolean"
+    },
+    "environmental_safeguard_flag": {
+      "type": "boolean"
+    },
+    "uncertainty_band": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

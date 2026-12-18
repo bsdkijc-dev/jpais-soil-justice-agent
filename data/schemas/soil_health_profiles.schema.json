@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "soil_health_profiles",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "soil_profile_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "soil_category_id": {
+      "type": "string"
+    },
+    "measurement_tier": {
+      "type": "string"
+    },
+    "ph_value": {
+      "type": "number"
+    },
+    "soc_pct": {
+      "type": "number"
+    },
+    "som_pct": {
+      "type": "number"
+    },
+    "bulk_density_g_cm3": {
+      "type": "number"
+    },
+    "infiltration_mm_hr": {
+      "type": "number"
+    },
+    "cec_cmol_kg": {
+      "type": "number"
+    },
+    "ec_salinity_ds_m": {
+      "type": "number"
+    },
+    "earthworm_count_per_m2": {
+      "type": "integer"
+    },
+    "data_ownership_holder": {
+      "type": "string"
+    },
+    "consent_status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

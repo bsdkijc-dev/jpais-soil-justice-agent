@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "soil_degradation_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "degradation_scenario_id": {
+      "type": "string"
+    },
+    "soil_profile_id": {
+      "type": "string"
+    },
+    "degradation_driver": {
+      "type": "string"
+    },
+    "severity_band": {
+      "type": "string"
+    },
+    "estimated_topsoil_loss_t_ha_yr": {
+      "type": "number"
+    },
+    "tenure_pressure_flag": {
+      "type": "boolean"
+    },
+    "remediation_priority": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agricultural_input_cost_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "input_cost_scenario_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "crop_name": {
+      "type": "string"
+    },
+    "baseline_input_spend_idr_ha": {
+      "type": "integer"
+    },
+    "transition_extra_labour_idr_ha": {
+      "type": "integer"
+    },
+    "estimated_input_delta_pct": {
+      "type": "number"
+    },
+    "debt_risk_band": {
+      "type": "string"
+    },
+    "no_guaranteed_savings_flag": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

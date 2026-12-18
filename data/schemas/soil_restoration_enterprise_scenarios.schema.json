@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "soil_restoration_enterprise_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "enterprise_scenario_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "service_line": {
+      "type": "string"
+    },
+    "ownership_model": {
+      "type": "string"
+    },
+    "verified_paying_customer_flag": {
+      "type": "boolean"
+    },
+    "quarterly_revenue_idr_est": {
+      "type": "integer"
+    },
+    "quarterly_cost_idr_est": {
+      "type": "integer"
+    },
+    "break_even_viable_flag": {
+      "type": "boolean"
+    },
+    "transparent_pricing_flag": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

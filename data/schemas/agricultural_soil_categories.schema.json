@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agricultural_soil_categories",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "soil_category_id": {
+      "type": "string"
+    },
+    "soil_order": {
+      "type": "string"
+    },
+    "texture_class": {
+      "type": "string"
+    },
+    "drainage_class": {
+      "type": "string"
+    },
+    "slope_class_pct": {
+      "type": "string"
+    },
+    "typical_ph_band": {
+      "type": "string"
+    },
+    "interpretation_scope": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

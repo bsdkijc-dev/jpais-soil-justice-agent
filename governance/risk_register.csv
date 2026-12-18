@@ -1,0 +1,7 @@
+risk_id,domain,severity,mitigation,status
+RSK-01,Contamination & Pathogens,CRITICAL,Exclude sewage/industrial waste; lab verification gate,ACTIVE_CONTROL
+RSK-02,Legal Currency,HIGH,Track UU 6/2023 amendments & Permentan 01/2019 revoking 70/2011,ACTIVE_CONTROL
+RSK-03,Land Tenure & Adat FPIC,HIGH,Mandatory tenure disaggregation & locked FPIC flag,ACTIVE_CONTROL
+RSK-04,Labour Exploitation,HIGH,"is_paid_lawful_role=True, unpaid_volunteer_flag=False",ACTIVE_CONTROL
+RSK-05,Data Privacy (UU PDP),HIGH,Zero real PII; farmer/cooperative soil data ownership,ACTIVE_CONTROL
+RSK-06,Double-Counting (64-69),MEDIUM,Explicit owner_boundary_note tags against Agents 66 & 68,ACTIVE_CONTROL

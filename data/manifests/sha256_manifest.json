@@ -1,0 +1,622 @@
+{
+  "agent": "CARYE-SH-SJ-RFSLSMEA v1.0",
+  "micro_agent_number": 63,
+  "seed": 20261218,
+  "created_at": "2026-12-18T12:51:00+07:00",
+  "schema_version": "1.0.0",
+  "dataset_count": 29,
+  "total_rows": 6782,
+  "duckdb_sha256": "5102f5eb34e4532f49ba1aca5cd877ba4a09b24f525ffd45cf5bd3190a9fc3c4",
+  "sqlite_sha256": "6a566850d61b43716ca6c2dbdd0e1605a54e15e4ba6aaf6e981d4863a66e000a",
+  "files": [
+    {
+      "dataset": "rural_communities",
+      "format": "csv",
+      "path": "data/synthetic/csv/rural_communities.csv",
+      "sha256": "fbbc4e56fc806ceeb8ff31e1a1551607cd64a7b5e8a46e9596a65132be7d0824",
+      "bytes": 3254
+    },
+    {
+      "dataset": "rural_communities",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/rural_communities.parquet",
+      "sha256": "da0e28a9ef8f6460ddf1590ccc3fbcd751f506d9189b22de0779532fa5923b5d",
+      "bytes": 10767
+    },
+    {
+      "dataset": "rural_communities",
+      "format": "json_schema",
+      "path": "data/schemas/rural_communities.schema.json",
+      "sha256": "ee0eadc0fe5e80beb7907c9cbb9665768ae59ab7b0c984a1147b191a0ae0fbc8",
+      "bytes": 1137
+    },
+    {
+      "dataset": "aggregate_producer_segments",
+      "format": "csv",
+      "path": "data/synthetic/csv/aggregate_producer_segments.csv",
+      "sha256": "fddb723c52e5a1f38f76acbf9f1305b5605871bf2c1db31affede17cedc16293",
+      "bytes": 139224
+    },
+    {
+      "dataset": "aggregate_producer_segments",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/aggregate_producer_segments.parquet",
+      "sha256": "e829c8446dcf83c101554a1c949c0b6d8c6db7a0021d753e7c508ad3ca689020",
+      "bytes": 21301
+    },
+    {
+      "dataset": "aggregate_producer_segments",
+      "format": "json_schema",
+      "path": "data/schemas/aggregate_producer_segments.schema.json",
+      "sha256": "8302960be3ac5b3883570924ae98401a3add5ab1570eb5631f65b635e9924fc1",
+      "bytes": 1259
+    },
+    {
+      "dataset": "aggregate_youth_segments",
+      "format": "csv",
+      "path": "data/synthetic/csv/aggregate_youth_segments.csv",
+      "sha256": "06efe4f99d7c837c290937b3382fb01ca3fb4184897cab17d7154597e33f7d33",
+      "bytes": 119247
+    },
+    {
+      "dataset": "aggregate_youth_segments",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/aggregate_youth_segments.parquet",
+      "sha256": "cfbdfc0da50c73e4b1a8d06e33b2b4834e7f7e6bf5f409e90db842c854cafe73",
+      "bytes": 19367
+    },
+    {
+      "dataset": "aggregate_youth_segments",
+      "format": "json_schema",
+      "path": "data/schemas/aggregate_youth_segments.schema.json",
+      "sha256": "393d206874a42ec31cced53b78909b597e0bf8c6e0ee6273e49ff21c4d109228",
+      "bytes": 1135
+    },
+    {
+      "dataset": "agricultural_soil_categories",
+      "format": "csv",
+      "path": "data/synthetic/csv/agricultural_soil_categories.csv",
+      "sha256": "991f6a2f8d83be5cd9bf977c050eefe3a4024d7f5fa7a3cf768008f5c3d11421",
+      "bytes": 27083
+    },
+    {
+      "dataset": "agricultural_soil_categories",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/agricultural_soil_categories.parquet",
+      "sha256": "daa26dc303eb0859fdd2e62253952a9bd9611b194099682864f83c4149f65b43",
+      "bytes": 10527
+    },
+    {
+      "dataset": "agricultural_soil_categories",
+      "format": "json_schema",
+      "path": "data/schemas/agricultural_soil_categories.schema.json",
+      "sha256": "f318c4d71589dd0d8a590e31c85ed8c79f9bbe3bdca1a4354ccd9cc38046862f",
+      "bytes": 1019
+    },
+    {
+      "dataset": "soil_health_profiles",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_health_profiles.csv",
+      "sha256": "bb46e47649ebcfa7e83e9d214f807aa230e3d84541e7ae5742c9264cd99ca6bf",
+      "bytes": 80318
+    },
+    {
+      "dataset": "soil_health_profiles",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_health_profiles.parquet",
+      "sha256": "3ff4277b15f8e7c08300e424ca4f0057632e4b0fdf926142ff64d4b78243eeed",
+      "bytes": 25825
+    },
+    {
+      "dataset": "soil_health_profiles",
+      "format": "json_schema",
+      "path": "data/schemas/soil_health_profiles.schema.json",
+      "sha256": "15365daa3fa971c4be669d6d3855e402314bd866ef4882efa87d661665e4ea84",
+      "bytes": 1390
+    },
+    {
+      "dataset": "soil_degradation_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_degradation_scenarios.csv",
+      "sha256": "22650de39319e95ccecf9c43d3b428336ec78ece403c0429038cd5499d64b17d",
+      "bytes": 42373
+    },
+    {
+      "dataset": "soil_degradation_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_degradation_scenarios.parquet",
+      "sha256": "ea65340b64e353816f814d3f35bb71c097ed72ae6f9a8bde04d34204865eb9ce",
+      "bytes": 14261
+    },
+    {
+      "dataset": "soil_degradation_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/soil_degradation_scenarios.schema.json",
+      "sha256": "612083c02146e71ca7b83cb402b35bb118975393762f65018013333e57c1c5ff",
+      "bytes": 1054
+    },
+    {
+      "dataset": "soil_testing_access_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_testing_access_scenarios.csv",
+      "sha256": "d3a608f698ff3f9e5cd1ffeec513eeaf83a9f869d7547cd5dc3873bc99985591",
+      "bytes": 38167
+    },
+    {
+      "dataset": "soil_testing_access_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_testing_access_scenarios.parquet",
+      "sha256": "a50d35b72a06d244bc4eeffd9ec7eeb9da17600dc828960e82a3b2232f3a7d84",
+      "bytes": 12506
+    },
+    {
+      "dataset": "soil_testing_access_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/soil_testing_access_scenarios.schema.json",
+      "sha256": "c9ddc5c50ad89ac654255352463b96a7453629b1875caf1bf60b4af0c0d53d0e",
+      "bytes": 1117
+    },
+    {
+      "dataset": "nutrient_management_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/nutrient_management_scenarios.csv",
+      "sha256": "0fb09af6e4aca549c4d33864e8220575c38111b5f6bce070016b494808bcbae1",
+      "bytes": 52379
+    },
+    {
+      "dataset": "nutrient_management_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/nutrient_management_scenarios.parquet",
+      "sha256": "4bcc7e08dfc6aedea8054b0ab5638a40de58e21c4105d3b9dbe876452fa76941",
+      "bytes": 15190
+    },
+    {
+      "dataset": "nutrient_management_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/nutrient_management_scenarios.schema.json",
+      "sha256": "4640f2be715ef7c8d7c05c4e82a99b68b829ab84732bf61b327b091daed0c145",
+      "bytes": 1110
+    },
+    {
+      "dataset": "organic_biomass_resource_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/organic_biomass_resource_scenarios.csv",
+      "sha256": "2c9bed631beda3c93a7c1a53ac7b79dd41c2f1452750b5bd89e08ee18617132c",
+      "bytes": 49764
+    },
+    {
+      "dataset": "organic_biomass_resource_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/organic_biomass_resource_scenarios.parquet",
+      "sha256": "d0035c9d6549e44ef4296e932216ea1f330a3bdacff54ab4ea2d2228ad9994ba",
+      "bytes": 17674
+    },
+    {
+      "dataset": "organic_biomass_resource_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/organic_biomass_resource_scenarios.schema.json",
+      "sha256": "f878dd383280143f546f9c899c1c42a8909edfb5c6171210efa72f0a17c8eb62",
+      "bytes": 1173
+    },
+    {
+      "dataset": "compost_production_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/compost_production_scenarios.csv",
+      "sha256": "95cb0252764bbc5c9aa6113cf5711e7c06192e05935ff9f97db8e0c1f29d7561",
+      "bytes": 43722
+    },
+    {
+      "dataset": "compost_production_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/compost_production_scenarios.parquet",
+      "sha256": "ac2a21ef701d6e540a4764a09c3189dd25fab232ce3bf7ba8812206b9976fcfd",
+      "bytes": 17118
+    },
+    {
+      "dataset": "compost_production_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/compost_production_scenarios.schema.json",
+      "sha256": "dca2bf3df64b0954ea1a9ec7e4c2dfe5cf1e913979099d477f3017eda6c058ff",
+      "bytes": 1181
+    },
+    {
+      "dataset": "compost_quality_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/compost_quality_scenarios.csv",
+      "sha256": "827634ef5fa29bfb7cb183b28d8f4276845ebb2a722143cae043b75382864f8d",
+      "bytes": 44496
+    },
+    {
+      "dataset": "compost_quality_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/compost_quality_scenarios.parquet",
+      "sha256": "133e1ca8b118c5e2185335bf3e7f995edbacab9779f39f505f63acb776ee04b4",
+      "bytes": 18150
+    },
+    {
+      "dataset": "compost_quality_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/compost_quality_scenarios.schema.json",
+      "sha256": "dad8a7eb824d9c60dc1ad10488798f37c6d1e2933e34b34f291c24c675d6eec7",
+      "bytes": 1331
+    },
+    {
+      "dataset": "organic_amendment_product_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/organic_amendment_product_scenarios.csv",
+      "sha256": "e8e784dc4412df0e761cb22579401a485c3b6591fb8a83747b4abe40625f03cd",
+      "bytes": 28599
+    },
+    {
+      "dataset": "organic_amendment_product_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/organic_amendment_product_scenarios.parquet",
+      "sha256": "5399878c4c53d648a229cb9dfb17bec023b18224f7e599d61559e529834b65ef",
+      "bytes": 11196
+    },
+    {
+      "dataset": "organic_amendment_product_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/organic_amendment_product_scenarios.schema.json",
+      "sha256": "08d32c2c4466301fc4fa65ec93b8e5bf6e50ae338850f1cc81f6bab813489527",
+      "bytes": 1060
+    },
+    {
+      "dataset": "regenerative_farming_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/regenerative_farming_scenarios.csv",
+      "sha256": "47c6cc9bcc8304aea42d447edb60da3c3cc46d48394c3f9ac55850baa97fc52b",
+      "bytes": 49014
+    },
+    {
+      "dataset": "regenerative_farming_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/regenerative_farming_scenarios.parquet",
+      "sha256": "dba3f1b291b202adaf5b61d7facc57657102221bf2f5534cc6a18d6afe14e88f",
+      "bytes": 15759
+    },
+    {
+      "dataset": "regenerative_farming_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/regenerative_farming_scenarios.schema.json",
+      "sha256": "22ac690dd600993b5777623d01288a4a85bbb76f6c006b3386b7c459b37022f8",
+      "bytes": 1106
+    },
+    {
+      "dataset": "erosion_land_degradation_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/erosion_land_degradation_scenarios.csv",
+      "sha256": "aac4f448c37224c294ac80991f10869eebdbfb8451088466daa9578ba7953029",
+      "bytes": 34956
+    },
+    {
+      "dataset": "erosion_land_degradation_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/erosion_land_degradation_scenarios.parquet",
+      "sha256": "338f6ff71bd7ccfc2490aaa4948681f56c2726104ba5f7854874ea2e2c78c96d",
+      "bytes": 13685
+    },
+    {
+      "dataset": "erosion_land_degradation_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/erosion_land_degradation_scenarios.schema.json",
+      "sha256": "19b59d62067fd3c95a4633b165600e50e94428ba1d1973dce633c807737b0498",
+      "bytes": 1059
+    },
+    {
+      "dataset": "soil_water_resilience_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_water_resilience_scenarios.csv",
+      "sha256": "0698fd404b083446f25feb5f6dc34baacdd51b84ebb18d147c7526d193803b66",
+      "bytes": 35439
+    },
+    {
+      "dataset": "soil_water_resilience_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_water_resilience_scenarios.parquet",
+      "sha256": "9f4e70bbd4db5f88b24cad7779f6ead6fec0873d646e9f05d54b61235c4dd524",
+      "bytes": 13300
+    },
+    {
+      "dataset": "soil_water_resilience_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/soil_water_resilience_scenarios.schema.json",
+      "sha256": "3bdecbacf07bd892fbbeab08e14708a745a1f116107506f63f4864eccad1c2b6",
+      "bytes": 1063
+    },
+    {
+      "dataset": "agroforestry_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/agroforestry_scenarios.csv",
+      "sha256": "f4a3e463a9e6ff00c5bfcaef72833538a17eedb465b76ed8be1b6c6f89209861",
+      "bytes": 34363
+    },
+    {
+      "dataset": "agroforestry_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/agroforestry_scenarios.parquet",
+      "sha256": "1f61d4f88e537b73d732b96e3e1dd910774b637d0506e0cfe24abb7eeaa220df",
+      "bytes": 11604
+    },
+    {
+      "dataset": "agroforestry_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/agroforestry_scenarios.schema.json",
+      "sha256": "516ba8a86b0c78b386ae60628b7b1a8a67b9fff5b70a1f9d51e926b43e124228",
+      "bytes": 1119
+    },
+    {
+      "dataset": "crop_livestock_nutrient_cycle_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/crop_livestock_nutrient_cycle_scenarios.csv",
+      "sha256": "51dd586995d850cfe2f1c25cf7cc8f699168034cbd06a983b60aedc2f942064a",
+      "bytes": 32576
+    },
+    {
+      "dataset": "crop_livestock_nutrient_cycle_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/crop_livestock_nutrient_cycle_scenarios.parquet",
+      "sha256": "034823492e1f6274fc4fcebbe6fbdff890853084be2fb7daeef15304b499ab35",
+      "bytes": 12004
+    },
+    {
+      "dataset": "crop_livestock_nutrient_cycle_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/crop_livestock_nutrient_cycle_scenarios.schema.json",
+      "sha256": "d03bbcc57aade6cee396d819e3fc8f43e5d8561fdfe0da8d8fd17461d4570e5a",
+      "bytes": 1125
+    },
+    {
+      "dataset": "youth_soil_employment_profiles",
+      "format": "csv",
+      "path": "data/synthetic/csv/youth_soil_employment_profiles.csv",
+      "sha256": "0c94ff8df6fe134f11b15710b834e71fe1c78ecf2ea05b81c95cac5c4316305f",
+      "bytes": 110549
+    },
+    {
+      "dataset": "youth_soil_employment_profiles",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/youth_soil_employment_profiles.parquet",
+      "sha256": "5e535c4337f96b8e07632c56caacffd639272c99c1d67ea04c8c636679b9e98f",
+      "bytes": 18232
+    },
+    {
+      "dataset": "youth_soil_employment_profiles",
+      "format": "json_schema",
+      "path": "data/schemas/youth_soil_employment_profiles.schema.json",
+      "sha256": "ba7e5e347306a03f580bfe53d9711bf4eddd740a31227d0c0c105729f81bd578",
+      "bytes": 1348
+    },
+    {
+      "dataset": "soil_literacy_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_literacy_scenarios.csv",
+      "sha256": "7040aa56dd6693e8e6461f4a29ec53eb64867ffc900e5a659831db482fd34abd",
+      "bytes": 39264
+    },
+    {
+      "dataset": "soil_literacy_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_literacy_scenarios.parquet",
+      "sha256": "44265aeec1df888b0689d9b2506d6ca30d56c9a8666eaeaa73fdb414ea7c5b0f",
+      "bytes": 10977
+    },
+    {
+      "dataset": "soil_literacy_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/soil_literacy_scenarios.schema.json",
+      "sha256": "24af921310bfb36a71c362e56b7514231d10b63eb9d8777edb2d9eb1354284f8",
+      "bytes": 978
+    },
+    {
+      "dataset": "inclusion_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/inclusion_scenarios.csv",
+      "sha256": "91a2436c90cc331e178b1ad3185825dbc6c1e5dd134e134fe8755264e67e20f7",
+      "bytes": 41931
+    },
+    {
+      "dataset": "inclusion_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/inclusion_scenarios.parquet",
+      "sha256": "09859bebf9831160fb399341e1c23eb223ff676299efd632c95348b08e664918",
+      "bytes": 12462
+    },
+    {
+      "dataset": "inclusion_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/inclusion_scenarios.schema.json",
+      "sha256": "d18629a9b286285a48ca45e46b1c4e792151abaa08aebc5695315ac536a0094a",
+      "bytes": 1091
+    },
+    {
+      "dataset": "soil_restoration_enterprise_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/soil_restoration_enterprise_scenarios.csv",
+      "sha256": "671167ee4a2ef667029534f9e361cba31991deb07ceca2308b6c7f20d2eb43ff",
+      "bytes": 40021
+    },
+    {
+      "dataset": "soil_restoration_enterprise_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/soil_restoration_enterprise_scenarios.parquet",
+      "sha256": "dd9d1b87fe7974350e75c18139afe45cb41727af4a76e3ce885afebd6479456b",
+      "bytes": 15645
+    },
+    {
+      "dataset": "soil_restoration_enterprise_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/soil_restoration_enterprise_scenarios.schema.json",
+      "sha256": "1c6d982d9eaaf2dc566f58f46c22dd2742837481e011737cd3bbab7e41ae7728",
+      "bytes": 1193
+    },
+    {
+      "dataset": "agricultural_input_cost_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/agricultural_input_cost_scenarios.csv",
+      "sha256": "c4587c9c56a9e4be01a9474fdab78e1698ec2f7665e9c3a6ed2a33311a5f3a99",
+      "bytes": 34206
+    },
+    {
+      "dataset": "agricultural_input_cost_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/agricultural_input_cost_scenarios.parquet",
+      "sha256": "2c3aedd0447dd10def64a0658d37dd618b61f994d90106563e886b929bc932c9",
+      "bytes": 15622
+    },
+    {
+      "dataset": "agricultural_input_cost_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/agricultural_input_cost_scenarios.schema.json",
+      "sha256": "213bced9742630b01c452c6328aef5cbd987a0140dea574db8a7c08cacde1d79",
+      "bytes": 1129
+    },
+    {
+      "dataset": "contamination_safety_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/contamination_safety_scenarios.csv",
+      "sha256": "8827b94a9b3ea66d27b1a6cacd7738e73479c20bd0b0ad5c22b61ae004b6354a",
+      "bytes": 38430
+    },
+    {
+      "dataset": "contamination_safety_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/contamination_safety_scenarios.parquet",
+      "sha256": "7261d4d8049db1df4037eef6307d9f6c0562e403addbb475566fadad2beeba9f",
+      "bytes": 12478
+    },
+    {
+      "dataset": "contamination_safety_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/contamination_safety_scenarios.schema.json",
+      "sha256": "726b909eb461c3623b75fe7ace5db5937b1ede146738e084b8db1d70bdbe9d6b",
+      "bytes": 1119
+    },
+    {
+      "dataset": "policy_investment_scenarios",
+      "format": "csv",
+      "path": "data/synthetic/csv/policy_investment_scenarios.csv",
+      "sha256": "be90fda6527e0d691ea06a98d36a0c113f77be80ba96d6f40c55910b2c83d7ea",
+      "bytes": 25805
+    },
+    {
+      "dataset": "policy_investment_scenarios",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/policy_investment_scenarios.parquet",
+      "sha256": "d95f5ab25c63e6a023b92c55809df97fef7455a6bb193e4d213d811e95ccccc7",
+      "bytes": 11819
+    },
+    {
+      "dataset": "policy_investment_scenarios",
+      "format": "json_schema",
+      "path": "data/schemas/policy_investment_scenarios.schema.json",
+      "sha256": "4a822ce67deba2ae7d04eb6f3f835466dc5f76da047d596dab9cdcbe08b0e2db",
+      "bytes": 1075
+    },
+    {
+      "dataset": "regulatory_instruments",
+      "format": "csv",
+      "path": "data/synthetic/csv/regulatory_instruments.csv",
+      "sha256": "04af0fa47061b31914446077599939ec5c80d77ece27ae5e828a8a1938f6b418",
+      "bytes": 42460
+    },
+    {
+      "dataset": "regulatory_instruments",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/regulatory_instruments.parquet",
+      "sha256": "2a7b50d0edd1b5014c11594edc9e1acb255b84445929cbef0ca7c63172ef7d4e",
+      "bytes": 16164
+    },
+    {
+      "dataset": "regulatory_instruments",
+      "format": "json_schema",
+      "path": "data/schemas/regulatory_instruments.schema.json",
+      "sha256": "e8e81ff13bd008f46d672824ea1644e1dc049847b3eb514d7d3dd87ae76baf41",
+      "bytes": 1126
+    },
+    {
+      "dataset": "regulatory_provisions",
+      "format": "csv",
+      "path": "data/synthetic/csv/regulatory_provisions.csv",
+      "sha256": "5be7257194a9a0639b8e3c89e0fc839d6dd07bc1c3b2802b3d50debb8e12bbd6",
+      "bytes": 71916
+    },
+    {
+      "dataset": "regulatory_provisions",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/regulatory_provisions.parquet",
+      "sha256": "ad51199043299212e50b1fe356f72b10e852b3348a7b83185219bdb79dbdc63f",
+      "bytes": 14389
+    },
+    {
+      "dataset": "regulatory_provisions",
+      "format": "json_schema",
+      "path": "data/schemas/regulatory_provisions.schema.json",
+      "sha256": "9c574fa364cc108f87fae6b251d5ff85a159f37b9d04754413911d47a41e7e00",
+      "bytes": 901
+    },
+    {
+      "dataset": "evidence_records",
+      "format": "csv",
+      "path": "data/synthetic/csv/evidence_records.csv",
+      "sha256": "7045a9c2f366c0eecd2842aa677ea52e07a89c8741f847ce15bc6f3cc083c42c",
+      "bytes": 69801
+    },
+    {
+      "dataset": "evidence_records",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/evidence_records.parquet",
+      "sha256": "c93e9ae89621e07a12a841fa90c38d2360debe3965c4e1ee748b823ded388a5c",
+      "bytes": 11547
+    },
+    {
+      "dataset": "evidence_records",
+      "format": "json_schema",
+      "path": "data/schemas/evidence_records.schema.json",
+      "sha256": "9e098631443ebe6029a165ad05cea586a0c79eaa10e674bdd8795da1f9a870bf",
+      "bytes": 898
+    },
+    {
+      "dataset": "policy_interventions",
+      "format": "csv",
+      "path": "data/synthetic/csv/policy_interventions.csv",
+      "sha256": "8a0abcb36c12934698564facd177d5e3e0af3e93cdf705f43af4148938e78141",
+      "bytes": 38157
+    },
+    {
+      "dataset": "policy_interventions",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/policy_interventions.parquet",
+      "sha256": "db695c200740f80fd0ca6975debd61148be5cb5753802fb30a076a1913ccf0b2",
+      "bytes": 13968
+    },
+    {
+      "dataset": "policy_interventions",
+      "format": "json_schema",
+      "path": "data/schemas/policy_interventions.schema.json",
+      "sha256": "61d15e65261c4142fc034e49772d155088b95c4bde2a8a66ff2273b625f5a7f3",
+      "bytes": 1100
+    },
+    {
+      "dataset": "evaluation_indicators",
+      "format": "csv",
+      "path": "data/synthetic/csv/evaluation_indicators.csv",
+      "sha256": "aa1677cb71bc9515ff10a6bc34296665bbb079fef5d82c10d015b525e89d3dc5",
+      "bytes": 29056
+    },
+    {
+      "dataset": "evaluation_indicators",
+      "format": "parquet",
+      "path": "data/synthetic/parquet/evaluation_indicators.parquet",
+      "sha256": "b08b9a1d690295bd8633f60953d43477ba6358c99547457e71a1dbbbf1760190",
+      "bytes": 11889
+    },
+    {
+      "dataset": "evaluation_indicators",
+      "format": "json_schema",
+      "path": "data/schemas/evaluation_indicators.schema.json",
+      "sha256": "2742eb7dee654c73cdac9ba9d3ac1f754c31c3d5e7ca41c667c5a23fbb6b9253",
+      "bytes": 932
+    }
+  ]
+}

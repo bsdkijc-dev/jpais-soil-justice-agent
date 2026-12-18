@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "regenerative_farming_scenarios",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "regen_scenario_id": {
+      "type": "string"
+    },
+    "soil_profile_id": {
+      "type": "string"
+    },
+    "practice_type": {
+      "type": "string"
+    },
+    "tenure_type": {
+      "type": "string"
+    },
+    "tenure_security_fit": {
+      "type": "string"
+    },
+    "transition_cost_idr_ha": {
+      "type": "integer"
+    },
+    "short_term_yield_dip_risk": {
+      "type": "string"
+    },
+    "expected_horizon_seasons": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}

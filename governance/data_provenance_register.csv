@@ -1,0 +1,3 @@
+source_id,category,origin,synthetic_flag,verification_status,notes
+SRC-001,Synthetic Pilot,SYNTHETIC_PILOT_SEED_20261218,true,SYNTHETIC_ONLY,29 normalized CSV/Parquet tables in DuckDB/SQLite
+SRC-002,Official Legal Metadata,JDIH BPK / Kementan / BRIN,false,VERIFIED_2026-12-18,10 core anchor rows in regulatory_instruments

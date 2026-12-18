@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "aggregate_youth_segments",
+  "type": "object",
+  "schema_version": "1.0.0",
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "data_origin": {
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "type": "boolean"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "provenance_status": {
+      "type": "string"
+    },
+    "youth_segment_id": {
+      "type": "string"
+    },
+    "community_id": {
+      "type": "string"
+    },
+    "age_band": {
+      "type": "string"
+    },
+    "gender_group": {
+      "type": "string"
+    },
+    "disability_access_needed": {
+      "type": "boolean"
+    },
+    "education_band": {
+      "type": "string"
+    },
+    "current_work_status": {
+      "type": "string"
+    },
+    "segment_size_est": {
+      "type": "integer"
+    },
+    "grievance_channel_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "data_origin",
+    "synthetic_flag",
+    "created_at",
+    "schema_version",
+    "provenance_status"
+  ]
+}
