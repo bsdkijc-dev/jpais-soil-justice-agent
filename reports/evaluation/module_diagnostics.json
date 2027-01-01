@@ -1,13 +1,13 @@
 {
   "module_01_regulatory_observatory": {
     "total_instruments": 150,
-    "verified_jdih_anchors": 10,
+    "verified_jdih_anchors": 8,
     "synthetic_placeholder_slots": 140,
     "permentan_01_2019_revokes_70_2011_tracked": true
   },
   "module_02_soil_health": {
     "profile_count": 300,
-    "ph_min": 4.41,
+    "ph_min": 4.5,
     "ph_max": 7.88,
     "soc_mean_pct": 2.2,
     "som_mean_pct": 3.793,
@@ -19,7 +19,7 @@
     "vendor_conflict_free_pct": 84.5,
     "farmer_data_ownership_pct": 100.0,
     "median_cost_idr": 150000,
-    "barrier_high_cost_count": 63
+    "barrier_high_cost_count": 72
   },
   "module_04_nutrient_justice": {
     "total_scenarios": 250,
@@ -37,25 +37,25 @@
     "production_batches": 250,
     "sewage_industrial_excluded_all": true,
     "quality_records": 200,
-    "mature_tested_count": 116,
-    "hold_retest_count": 84,
-    "sni_19_7030_2004_match_count": 19
+    "mature_tested_count": 129,
+    "hold_retest_count": 71,
+    "sni_19_7030_2004_match_count": 24
   },
   "module_07_amendment_enterprise": {
     "product_scenarios": 150,
     "safety_cleared_count": 127,
-    "positive_margin_count": 97,
-    "median_price_idr_kg": 1800
+    "positive_margin_count": 150,
+    "median_price_idr_kg": 2500
   },
   "module_08_regenerative_farming": {
     "total_scenarios": 250,
-    "tenant_low_security_count": 59,
+    "tenant_low_security_count": 75,
     "median_transition_cost_idr_ha": 2230285,
     "high_short_term_yield_dip_risk": 80
   },
   "module_09_erosion_control": {
     "total_scenarios": 200,
-    "qualified_eng_review_required": 64,
+    "qualified_eng_review_required": 80,
     "median_cost_idr_ha": 4030024
   },
   "module_10_water_resilience": {

@@ -43,7 +43,12 @@ def test_verified_jdih_anchor_present(duck_con, code):
         [code],
     ).fetchone()
     assert row is not None
-    assert row[0] == "VERIFIED_PHASE_1_JDIH"
+    # Data 1.1.0: two rules keep a weaker label, because their date is not from JDIH.
+    expected = {
+        "Kepmentan No. 261/KPTS/SR.310/M/4/2019": "DATE_NOT_CONFIRMED",
+        "SNI 19-7030-2004": "DATE_FROM_BSN_CATALOGUE_COPY",
+    }
+    assert row[0] == expected.get(code, "VERIFIED_PHASE_1_JDIH")
     assert row[1] is False
     assert row[2].startswith("https://")
 

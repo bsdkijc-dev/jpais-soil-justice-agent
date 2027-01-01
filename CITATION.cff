@@ -1,5 +1,14 @@
 cff-version: 1.2.0
-title: CARYE-SH-SJ-RFSLSMEA v1.0 (Micro-Agent 63)
-message: If you use this synthetic pilot architecture, please cite it as below.
-version: 1.0.0
-date-released: 2026-12-18
+title: "CARYE-63 Soil Justice Synthetic Pilot 2026"
+type: dataset
+version: "1.1.0"
+date-released: "2027-01-01"
+doi: 10.34740/kaggle/dsv/25600273
+url: "https://www.kaggle.com/datasets/judicialcollege/carye-63-soil-justice-synthetic-pilot"
+repository-code: "https://github.com/bsdkijc-dev/jpais-soil-justice-agent"
+license: Apache-2.0
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+message: "If you use this synthetic dataset, please cite it. It holds no field or laboratory data."
